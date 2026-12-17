@@ -35,7 +35,7 @@ You give it a set of processes (PID, arrival time, burst time). It schedules the
 
 Then press the red button and the same schedule is carried out by the operating system: one real child process per job, created with `fork()`, pre-empted with `kill(SIGSTOP)`, dispatched with `kill(SIGCONT)` and talked to through `pipe()`. Every system call is highlighted live in the GUI.
 
-![Screenshot of the simulator](docs/screenshot.png)
+![Screenshot of the simulator](gui_system_calls.png)
 
 ## ✨ Highlights
 
