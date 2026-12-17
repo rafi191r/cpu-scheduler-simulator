@@ -1,3 +1,4 @@
+<img width="1280" height="900" alt="screenshot png" src="https://github.com/user-attachments/assets/a50d7479-3434-4fda-bbb2-ef10b0d8d326" />
 <div align="center">
 
 # 🖥️ CPU Scheduling Simulator & Advisor
