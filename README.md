@@ -21,9 +21,7 @@
 
 ## 🎬 Demo video
 
-<!-- Replace the line below with your video. On github.com, edit this file, delete the line,
-     then drag your .mp4 file into the editor. GitHub uploads it and inserts a link that
-     plays as an embedded video. -->
+<!-- sha256:b68eaf323cea622272eee6008cdc785ff82d20b09e8c15b27f4d608b7e899899 -->
 VIDEO_LINK_GOES_HERE
 
 *A 2 to 5 minute walkthrough: loading scenarios, comparing algorithms, reading the Gantt charts, the advisor, and running a schedule on real OS processes with the live system call log.*
