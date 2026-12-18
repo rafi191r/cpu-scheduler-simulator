@@ -21,7 +21,7 @@
 
 ## 🎬 Demo video
 
-<!-- sha256:b68eaf323cea622272eee6008cdc785ff82d20b09e8c15b27f4d608b7e899899 -->
+<!-- https://github.com/rafi191r/cpu-scheduler-simulator/releases/download/v1.0/demo.mp4 -->
 VIDEO_LINK_GOES_HERE
 
 *A 2 to 5 minute walkthrough: loading scenarios, comparing algorithms, reading the Gantt charts, the advisor, and running a schedule on real OS processes with the live system call log.*
