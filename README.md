@@ -13,7 +13,7 @@
 
 *CSE323 Operating Systems course project*
 
-**[🌐 Project page](https://YOUR-USERNAME.github.io/cpu-scheduler-simulator/) · [🎬 Demo video](#-demo-video) · [⚙️ Technical docs](TECHNICAL.md)**
+
 
 </div>
 
